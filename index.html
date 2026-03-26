@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do Task Manager</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2><i class="fa-solid fa-bolt"></i> Task Manager Pro</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about-project.html">About</a></li>
+      <li><a href="developers.html">Devs</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 30px;">
+        <h1 style="font-size: 2.5rem; color: #00d9ff; text-shadow: 0 0 10px rgba(0,217,255,0.3);">
+            <i class="fa-solid fa-list-check"></i> To Do Task Manager
+        </h1>
+        <p style="color: #8b949e; margin-top: 5px;">Simple. Organized. Efficient.</p>
+    </div>
+
+    <div class="stats-container">
+      <div class="stat-box clickable" id="totalBox">Total: <span id="totalCount">0</span></div>
+      <div class="stat-box clickable" id="pendingBox" style="color: orange;">Pending: <span id="pendingCount">0</span></div>
+      <div class="stat-box clickable" id="doneBox" style="color: lime;">Done: <span id="doneCount">0</span></div>
+      <button id="themeToggle" class="stat-box clickable"><i class="fa-solid fa-moon"></i></button>
+    </div>
+
+    <div class="search-section">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <input type="text" id="searchInput" placeholder="Search for a task...">
+      <button id="exportBtn" title="Download PDF"><i class="fa-solid fa-file-pdf"></i> PDF</button>
+    </div>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="What needs to be done?" autofocus>
+      <button id="addBtn"><i class="fa-solid fa-plus"></i> Add Task</button>
+      <button id="clearAllBtn" class="danger-btn" title="Clear All"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+
+    <table id="myTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Task Description</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="taskTable"></tbody>
+    </table>
+  </div>
+
+  <audio id="dingSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+  <audio id="popSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

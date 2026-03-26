@@ -1,0 +1,39 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: #0d1117; color: #00d9ff; transition: 0.3s; padding: 20px; }
+body.light-mode { background: #f0f2f5; color: #333; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 5% 20px; border-bottom: 1px solid #333; position: relative; z-index: 1000; }
+.navbar ul { list-style: none; display: flex; gap: 20px; }
+.navbar ul li a { color: inherit; text-decoration: none; font-weight: bold; font-size: 0.9rem; transition: 0.3s; }
+.navbar ul li a:hover { color: #fff; text-shadow: 0 0 10px #00d9ff; }
+
+.container { max-width: 900px; margin: 30px auto; background: #161b22; padding: 2rem; border-radius: 15px; box-shadow: 0 0 20px rgba(0, 217, 255, 0.2); }
+body.light-mode .container { background: #fff; color: #333; border: 1px solid #ddd; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+
+.stats-container { display: flex; gap: 10px; margin-bottom: 20px; }
+.stat-box { flex: 1; background: #0d1117; border: 1px solid #333; padding: 15px; border-radius: 10px; text-align: center; font-weight: bold; }
+body.light-mode .stat-box { background: #eee; border-color: #ccc; }
+.clickable { cursor: pointer; transition: 0.3s; }
+.clickable:hover { border-color: #00d9ff; background: #1c2128; }
+
+.search-section { display: flex; gap: 10px; margin-bottom: 15px; align-items: center; }
+.search-section input { flex: 1; padding: 12px; background: #000; border: 1px solid #333; color: #fff; border-radius: 6px; }
+body.light-mode .search-section input { background: #fff; color: #333; border-color: #ccc; }
+#exportBtn { background: #27ae60; color: #fff; border: none; padding: 12px 15px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+
+.input-section { display: flex; gap: 10px; margin-bottom: 20px; }
+.input-section input { flex: 1; padding: 12px; background: #000; border: 1px solid #00d9ff; color: #00d9ff; border-radius: 6px; }
+body.light-mode .input-section input { background: #fff; color: #333; border-color: #ccc; }
+#addBtn { background: #00d9ff; color: #000; border: none; padding: 0 25px; border-radius: 6px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+#addBtn:hover { background: #00b8d4; }
+.danger-btn { background: #ff4d4d; color: #fff; border: none; padding: 0 15px; border-radius: 6px; cursor: pointer; }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0 8px; }
+thead th { background: #00d9ff; color: #000; padding: 12px; text-transform: uppercase; font-size: 0.8rem; }
+tbody td { background: #21262d; padding: 15px; text-align: center; border-top: 1px solid #333; border-bottom: 1px solid #333; }
+body.light-mode td { background: #f9f9f9; color: #333; border-color: #ddd; }
+
+.status-btn { background: transparent; border: 1px dashed; padding: 5px 8px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+.edit-btn { background: #ffcc00; color: #000; border: none; padding: 6px 10px; border-radius: 4px; margin-right: 5px; cursor: pointer; }
+.delete-btn { background: transparent; border: 1px solid #ff4d4d; color: #ff4d4d; padding: 6px 10px; border-radius: 4px; cursor: pointer; transition: 0.3s; }
+.delete-btn:hover { background: #ff4d4d; color: #fff; }
